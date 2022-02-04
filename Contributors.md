@@ -1,4 +1,3 @@
-# Contributors
 
 _For Versions v1.0.0-v1.6.5_
 
