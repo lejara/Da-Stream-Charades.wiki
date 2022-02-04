@@ -1,5 +1,3 @@
-# Word Counts
-
 Video Games : 94
 
 Global Twitch Emotes: 103
