@@ -1,5 +1,5 @@
 ## Version 2.1.1 (2022-Feb-08)
-* Fix text bugs caused by google translate
+* Fixed text bugs caused by google translate
 * Added google translate support 
 
 ## Version 2.1.0 (2022-Feb-04)
