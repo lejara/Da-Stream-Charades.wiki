@@ -1,6 +1,6 @@
 ## Version 2.1.1 (2022-Feb-08)
 * Fixed text bugs caused by google translate
-* Added sort-of google translate support (all words are still in English, some category are still in english )
+* Added sort-of google translate support (all words are still in English, some category names are still in english )
 
 ## Version 2.1.0 (2022-Feb-04)
 
