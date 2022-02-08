@@ -1,3 +1,7 @@
+## Version 2.1.1 (2022-Feb-08)
+* Fix translation bugs caused by google translate
+* Added google translate support 
+
 ## Version 2.1.0 (2022-Feb-04)
 
 * Added "Use Another Channel's Emotes" (you can now use other twitch channels emotes)
