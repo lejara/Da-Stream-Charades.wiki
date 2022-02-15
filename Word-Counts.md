@@ -48,4 +48,4 @@ Hunter x Hunter: 56
 
 Fullmetal Alchemist: 35
 
-Objects  : 233
+Objects  : 179
