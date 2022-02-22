@@ -87,7 +87,7 @@ The old URL will redirect to the new one
 * Bug fixes
 
 ## Version 1.5 (2020-Mar-12)
-* Website rewrite!
+* Website CSS and HTML rewritten
 * New Look!
 * Mobile Friendly
 
