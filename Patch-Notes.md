@@ -11,7 +11,7 @@
 
 # Version 2.0.0 (2022-Feb-01)
 
-*Website Rewritten to React!*
+*Website Rewritten in React!*
 
 _The old 1.0 had problems that i wanted to fix for a long time._ _Was also my first website ever._
 
