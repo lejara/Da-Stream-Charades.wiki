@@ -4,7 +4,7 @@
 
 ## Version 2.1.0 (2022-Feb-04)
 
-* Added "Use Another Channel's Emotes" (you can now use other twitch channels emotes)
+* Added "Use Another Channel's Emotes" (you can now use other twitch channel's emotes)
 * Added Twitch Channel Name Sign in
 * Added Objects category (biggest category yet)
 * Minor bug fixes / Adjustments
