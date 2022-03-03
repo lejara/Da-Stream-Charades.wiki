@@ -32,7 +32,7 @@ New URL: [https://dastreamcharades.net/](https://dastreamcharades.net/)
 The old URL will redirect to the new one
 
 **New Features**
-- New Fresh layout
+- New UI
 - OAuth support, to play you must connect your twitch account
 - Better image error detection
 - Alternative words, added to words that need it
