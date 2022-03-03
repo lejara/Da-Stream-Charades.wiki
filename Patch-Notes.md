@@ -1,3 +1,9 @@
+## Version 2.1.2 (2022-Mar-03)
+- Fixed icon oversize flash during page load
+- Lowered pitch and compressed streak sounds
+- Slightly lowered win sound
+- Safe guard potential timer bug for users who saved their settings in earlier versions
+
 ## Version 2.1.1 (2022-Feb-08)
 * Fixed visual bugs caused by google translate
 * Added partial google translate support (all words are still in English)
