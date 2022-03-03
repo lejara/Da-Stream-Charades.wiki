@@ -1,6 +1,6 @@
 ## Version 2.1.2 (2022-Mar-03)
 - Fixed icon oversize flash during page load
-- Lowered pitch and compressed streak sounds
+- Lowered pitch and compressed peaks for streak sounds
 - Slightly lowered win sound
 - Safe guard potential timer bug for users who saved their settings in earlier versions
 
