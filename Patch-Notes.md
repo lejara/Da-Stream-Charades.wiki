@@ -31,9 +31,9 @@ New URL: [https://dastreamcharades.net/](https://dastreamcharades.net/)
 
 The old URL will redirect to the new one
 
-**New Features**
+**New Features/Adjustments**
 - New UI
-- OAuth support, to play you must connect your twitch account
+- OAuth support
 - Better image error detection
 - Alternative words, added to words that need it
 - Non-Strict Word Check 
@@ -44,13 +44,13 @@ The old URL will redirect to the new one
 - Streak sounds effects
 - Word Window now displays the Category the word is from
 - Search bar for categories
-- Telemetry, to help further improve the site
 
 
 **Dev Tools**
 
 - Tool to create new categories
 - Tests to check for word check errors
+- Telemetry, to help further improve the site
 
 
 **Categories Changes**
