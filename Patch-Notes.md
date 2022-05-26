@@ -12,17 +12,23 @@
 
 > Big thanks to [excellentgeek](https://linktr.ee/excellentgeek) for the french localization and the idea for adding them as an alt word
 
-> Secondary Languages can be set in settings or set automatically if your browser is set to any of the supported languages.
+```
 
-> Supported languages can contain a localization of given word which will be shown as the primary word (This is what viewers will see). It can also may/not contain a "Translated" variant which will be shown in the "Also Valid" list in the word window
+When active will show one or more vaild words in that language. The orginal english word will always be listed.
 
-> Words that contain a translated variant may have been created using translation software. In this update, it was made using DeepL
+Secondary Languages can be set in settings or set automatically if your browser is set to any of the supported languages.
 
-> Suppored Secondary Languages:
+Said word, may contain a localization which will be shown as the primary word (This is what viewers will see). Or  a "Translated" variant which will be shown in the "Also Valid" list in the word window
 
-> - French (Localized)
-> - Spanish (Localized/Translated)
-> - German (Translated)
+Words that contain a translated variant may have been created using translation software. In this update, it was made using DeepL
+
+Suppored Secondary Languages:
+
+- French (Localized)
+- Spanish (Localized/Translated)
+- German (Translated)
+```
+
 
 
 **Back-End Adjustments**
