@@ -8,26 +8,27 @@
 - Fixed bug in Firefox where if the popup was blocked it would crash the entire site
 - Fixed "Use Another Channel's Emotes" erroring when fetching certain valid channels
 - Other Minor Bug fixes
-* Added Secondary Languages
+* Added Secondary Languages Support
 
 > Big thanks to [excellentgeek](https://linktr.ee/excellentgeek) for the french localization and the idea for adding them as an alt word
 
-```
 
-When active will show one or more vaild words in that language. The orginal english word will always be listed.
+> When active, may show 0 or more vaild words in that language. The orginal english word will always be listed.  
+>
+> Secondary Language can be set in settings or set automatically if your browser is set to any of the supported languages.
+>
+> Said word, may contain a localization which will be shown as the primary word (This is what viewers will see). Or  a "Translated" variant which will be shown in the "Also Valid" list in the word window
+>
+> Words that contain a translated variant may have been created using translation software. In this update, it was made using DeepL
+>
+> Suppored Secondary Languages:
+>
+> - French (Localized)
+> - Spanish (Localized/Translated)
+> - German (Translated)
 
-Secondary Languages can be set in settings or set automatically if your browser is set to any of the supported languages.
 
-Said word, may contain a localization which will be shown as the primary word (This is what viewers will see). Or  a "Translated" variant which will be shown in the "Also Valid" list in the word window
 
-Words that contain a translated variant may have been created using translation software. In this update, it was made using DeepL
-
-Suppored Secondary Languages:
-
-- French (Localized)
-- Spanish (Localized/Translated)
-- German (Translated)
-```
 
 
 
