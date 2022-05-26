@@ -11,7 +11,7 @@
 
 > Big thanks to [excellentgeek](https://linktr.ee/excellentgeek) for the french localization and the idea for adding them as an alt word
 
-> Secondary Languages can be set in settings or set by default if your browser is set to any of the supported languages.
+> Secondary Languages can be set in settings or set automatically if your browser is set to any of the supported languages.
 
 > Supported languages can contain a localization of given word which will be shown as the primary word (This is what viewers will see). It can also may/not contain a "Translated" variant which will be shown in the "Also Valid" list in the word window
 
