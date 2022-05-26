@@ -1,5 +1,5 @@
 
-_For Versions v1.0.0-v1.6.5_
+# Versions v1.0.0-v1.6.5
 
 ### Code Contributors
 - Sotif
@@ -9,3 +9,8 @@ _For Versions v1.0.0-v1.6.5_
 ### Word Bank Help
 - ThotProcess
 - TheFinalSoul
+
+# Versions v2.0.0+
+
+### French Localization
+*  [excellentgeek](https://linktr.ee/excellentgeek)
