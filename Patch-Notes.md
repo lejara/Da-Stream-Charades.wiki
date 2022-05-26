@@ -1,3 +1,36 @@
+## Version 2.2.0 (2022-May-26)
+
+
+- Couple Adjustments to visuals
+- Expand "non-strict word check". Now includes accents and more non-letters characters 
+- Custom Words now has a UI (no more weird markdown!)
+- Moved "Use Another Channel's Emotes" to its own panel category
+- Minor Bug fixes
+- Fixed bug in Firefox where if the popup was blocked it would crash the entire site
+* Added Secondary Languages
+
+> Big thanks to [excellentgeek](https://linktr.ee/excellentgeek) for the french localization and the idea for adding them as an alt word
+
+> Secondary Languages can be set in settings or set by default if your browser is set to any of the supported languages.
+
+> Supported languages can contain a localization of given word which will be shown as the primary word (This is what viewers will see). It can also may/not contain a "Translated" variant which will be shown in the "Also Valid" list in the word window
+
+> Words that contain a translated variant may have been created using translation software. In this update, it was made using DeepL
+
+> Suppored Secondary Languages:
+
+> - French (Localized)
+> - Spanish (Localized/Translated)
+> - German (Translated)
+
+
+**Back-End Adjustments**
+- Retro-fit category parser (from a different project *wink* *wink*)
+- Refactor Panel Categories
+- Added translate category tool using deepl
+- Added category ui editor
+
+
 ## Version 2.1.2 (2022-Mar-03)
 - Fixed icon oversize flash during page load
 - Lowered pitch and compressed peaks for streak sounds
