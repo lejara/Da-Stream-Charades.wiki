@@ -7,6 +7,7 @@
 - Moved "Use Another Channel's Emotes" to its own panel category
 - Minor Bug fixes
 - Fixed bug in Firefox where if the popup was blocked it would crash the entire site
+- Fixed "Use Another Channel's Emotes" erroring when fetching certain valid channels
 * Added Secondary Languages
 
 > Big thanks to [excellentgeek](https://linktr.ee/excellentgeek) for the french localization and the idea for adding them as an alt word
