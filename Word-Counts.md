@@ -36,7 +36,7 @@ League Of Legends: 156
 
 Overwatch: 32
 
-Valorant: 39
+Valorant: 46
 
 7TV Emotes: 94
 
