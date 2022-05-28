@@ -3,6 +3,7 @@
 
 - Added Chat's Words Panel (Now your chat can add their own words!)
 - Added a small animation to player's messages
+- Added a link to another game
 - Expanded "non-strict word check"
 
 ## Version 2.2.0 (2022-May-26)
