@@ -1,8 +1,14 @@
+## Version 2.2.1 (2022-May-28)
+> Was going to add this update to 2.2.0 but I got lazy
+
+- Add Chat's Words Panel (Now your chat can add their own words for you!)
+- Added a small animation to player's messages
+- Expanded "non-strict word check"
+
 ## Version 2.2.0 (2022-May-26)
 
-
 - Couple Adjustments to visuals
-- Expand "non-strict word check". Now includes accents and more non-letters characters 
+- Expanded "non-strict word check". Now includes accents and more non-letters characters 
 - Custom Words now has a UI (no more weird markdown!)
 - Moved "Use Another Channel's Emotes" to its own panel category
 - Fixed bug in Firefox where if the popup was blocked it would crash the entire site
