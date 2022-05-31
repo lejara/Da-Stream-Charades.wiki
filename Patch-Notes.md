@@ -1,5 +1,4 @@
 ## Version 2.2.1 (2022-May-28)
-> Was going to add this update to 2.2.0 but I got lazy
 
 - Added Chat's Words Panel (Now your chat can add their own words!)
 - Added a small animation to player's messages
