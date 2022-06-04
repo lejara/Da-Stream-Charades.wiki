@@ -1,6 +1,8 @@
 ## Version 2.3.0 (2022-June-04)
 
-- New Colors Design
+> Ever since 1.0 i always was never happy with the colors. This update will try to fix this issue!
+
+- New Color Design
 - Minor Tuning to layout
 - Minor Adjustments to Win and Lost animation
 - Added animated background during gameplay
