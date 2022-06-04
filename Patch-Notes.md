@@ -1,6 +1,6 @@
 ## Version 2.3.0 (2022-June-04)
 
-> Ever since 1.0 i always was never happy with the colors. This update will try to fix this issue!
+> Ever since 1.0 i was never happy with the colors. This update will try to fix this issue!
 
 - New Color Design
 - Minor Tuning to layout
