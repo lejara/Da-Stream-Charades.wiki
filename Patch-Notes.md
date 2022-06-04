@@ -1,3 +1,8 @@
+## Version 2.2.2 (2022-June-03)
+
+- Fixed Channel Emotes failing for certain users
+> For some of you, twitch sends back a different id than what is needed
+
 ## Version 2.2.1 (2022-May-28)
 
 - Added Chat's Words Panel (Now your chat can add their own words!)
