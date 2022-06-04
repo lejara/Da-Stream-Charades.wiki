@@ -1,6 +1,6 @@
 ## Version 2.2.2 (2022-June-03)
 
-- Fixed Channel Emotes fetching failing for certain users
+- Fixed Channel Emotes failing to fetch emotes for certain users
 
 ## Version 2.2.1 (2022-May-28)
 
