@@ -1,3 +1,10 @@
+## Version 2.3.0 (2022-June-04)
+
+- New Colors Design
+- Minor Tuning to layout
+- Minor Adjustments to Win and Lost animation
+- Added animated background during gameplay
+
 ## Version 2.2.2 (2022-June-03)
 
 - Fixed Channel Emotes failing to fetch emotes for certain users
