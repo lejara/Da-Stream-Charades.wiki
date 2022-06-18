@@ -1,10 +1,10 @@
 ## Version 2.3.1 (2022-June-18)
 
--Added Disney Movies
--Added Companies/Brands
--Added Minecraft
--Added Job
--Small styles changes
+- Added Disney Movies
+- Added Companies/Brands
+- Added Minecraft
+- Added Job
+- Small styles changes
 
 
 
