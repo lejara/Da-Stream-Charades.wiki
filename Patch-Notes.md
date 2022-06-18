@@ -3,7 +3,7 @@
 - Added Disney Movies
 - Added Companies/Brands
 - Added Minecraft
-- Added Job
+- Added Jobs
 - Small styles changes
 
 
