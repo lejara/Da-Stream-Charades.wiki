@@ -1,3 +1,13 @@
+## Version 2.3.1 (2022-June-18)
+
+-Added Disney Movies
+-Added Companies/Brands
+-Added Minecraft
+-Added Job
+-Small styles changes
+
+
+
 ## Version 2.3.0 (2022-June-04)
 
 > Ever since 1.0 i was never happy with the colors. This update will try to fix this issue!
