@@ -49,3 +49,11 @@ Hunter x Hunter: 56
 Fullmetal Alchemist: 35
 
 Objects  : 179
+
+Disney Movies: 96
+
+Companies/Brands: 99
+
+Minecraft: 109
+
+Jobs: 87
