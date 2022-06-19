@@ -1,3 +1,8 @@
+## Version 2.3.2 (2022-June-19)
+
+-Added option to prevent a chatter to guess their own word in Chat Words
+-Chat Words now remembers it options when you reopen the panel
+
 ## Version 2.3.1 (2022-June-18)
 
 - Added Disney Movies
