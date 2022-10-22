@@ -1,3 +1,8 @@
+## Version 2.3.3 (2022-Oct-21)
+- Added Round Start Delay (You can turn it off in settings)
+- Small Adjustments to wording and styles
+
+
 ## Version 2.3.2 (2022-June-19)
 
 - Added option to prevent a chatter to guess their own word in Chat Words
