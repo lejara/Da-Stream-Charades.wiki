@@ -3,7 +3,7 @@
 - Added top 5 list
 - Added scoreboard panel to side panel
 
-> For correct guess both the streamer and viewer receives a score
+> For a correct guess both the streamer and viewer receives a score
 >
 > Viewer scores are calculated by how fast and frequent they win a round
 >
