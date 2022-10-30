@@ -10,7 +10,7 @@
 > Streamer score are calculated by the total scores of the top 15 and the total rounds they have won
 
 - Word guesses no longer allows trailing characters
-- Added more SFXs to round game play
+- Added more sounds effects to round game play
 - Updated 7TV Emotes
 - Minor style adjustments
 - Adjusted default settings
