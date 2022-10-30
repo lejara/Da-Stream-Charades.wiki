@@ -15,6 +15,7 @@
 - Minor style adjustments
 - Adjusted default settings
 - Fixed not being able to skip a round during round starting
+- Updated "How to Play"
 
 
 ## Version 2.3.3 (2022-Oct-21)
