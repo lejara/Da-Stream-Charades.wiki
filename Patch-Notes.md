@@ -1,3 +1,22 @@
+## Version 2.4.0 (2022-Oct-30)
+- Added scoring system
+- Added top 5 list
+- Added scoreboard panel to side panel
+
+> For correct guess both the streamer and viewer receives a score
+>
+> Viewer scores are calculated by how fast and frequent they win a round
+>
+> Streamer score are calculated by the total scores of the top 15 and the total rounds they have won
+
+- Word guesses no longer allows trailing characters
+- Added more SFXs to round game play
+- Updated 7TV Emotes
+- Minor style adjustments
+- Adjusted default settings
+- Fixed not being able to skip a round during round starting
+
+
 ## Version 2.3.3 (2022-Oct-21)
 - Added Round Start Delay (You can turn it off in settings)
 - Small Adjustments to wording and styles
