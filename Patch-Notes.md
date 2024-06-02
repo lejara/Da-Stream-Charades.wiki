@@ -1,6 +1,6 @@
 ## Version 2.5.1 (2024-Jun-2)
 - Added Global Twitch Emotes (Hard)
-- Included even more words to Global Twitch Emotes
+- Included a lot more words to Global Twitch Emotes
 - Fixed Images for BTTZ/FFZ/7TV (Hard)
 - Small Bug Fixes
 - Added two different hooray cheers that play at random
