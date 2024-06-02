@@ -3,7 +3,7 @@
 - Included a lot more words to Global Twitch Emotes
 - Fixed Images for BTTZ/FFZ/7TV (Hard)
 - Small Bug Fixes
-- Added two different hooray cheers that play at random
+- Added two slightly different hooray cheers that play at random
 
 ## Version 2.5.0 (2024-Jun-1)
 > Working on a bigger Project. But
