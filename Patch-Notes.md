@@ -1,3 +1,24 @@
+## Version 2.5.0 (2024-Jun-1)
+> Working on a bigger Project. But
+People are still interested. So I update.
+
+- Fixed images for certain categories. Especially 7TV. (One day ill actually store the images myself. sorry)
+- Added a new Filter region "Famous People" and moved valid categories to it.
+- Added Historical Figures category
+- Small changes in website looks
+- Fixed a small build issue. (I hate NPM)
+
+Adjusted Categories
+> Mostly added and removed some words
+- Valorant (New agents, new words)
+- 7TV (Made it more relevant)
+- Live Streamers. (Made it more relevant)
+- Youtubers (Only added one more youtuber)
+- Superheroes (Added more superheroes)
+- TV Shows
+- Twitch Emotes
+
+
 ## Version 2.4.0 (2022-Oct-30)
 - Added scoring system
 - Added top 5 list
