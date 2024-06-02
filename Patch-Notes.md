@@ -23,7 +23,6 @@ Adjusted Categories
 - Youtubers (Only added one more youtuber)
 - Superheroes (Added more superheroes)
 - TV Shows
-- Twitch Emotes
 
 
 ## Version 2.4.0 (2022-Oct-30)
