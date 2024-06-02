@@ -5,7 +5,7 @@ People are still interested. So I update.
 - Fixed images for certain categories. Especially 7TV. (One day ill actually store the images myself. sorry)
 - Added a new Filter region "Famous People" and moved valid categories to it.
 - Added Historical Figures category
-- Small changes in website looks
+- Small changes to website looks
 - Fixed a small build issue. (I hate NPM)
 
 Adjusted Categories
