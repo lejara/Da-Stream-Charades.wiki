@@ -11,7 +11,7 @@ People are still interested. So I update.
 Adjusted Categories
 > Mostly added and removed some words
 - Valorant (New agents, new words)
-- 7TV (Made it more relevant)
+- 7TV 
 - Live Streamers. (Made it more relevant)
 - Youtubers (Only added one more youtuber)
 - Superheroes (Added more superheroes)
