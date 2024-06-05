@@ -1,3 +1,6 @@
+## Version 2.5.2 (2024-Jun-5)
+- Fixed "Your 7TV Emotes" and "Use Another Channel Emotes/7TV" web request
+
 ## Version 2.5.1 (2024-Jun-2)
 - Added Global Twitch Emotes (Hard)
 - Included a lot more words to Global Twitch Emotes
