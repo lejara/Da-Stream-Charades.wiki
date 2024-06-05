@@ -2,7 +2,7 @@
 - Fixed "Your 7TV Emotes" and "Use Another Channel Emotes/7TV" fail on fetching emotes
 
 ## Version 2.5.1 (2024-Jun-2)
-- Added Global Twitch Emotes (Hard)
+- Added Global Twitch Emotes (Hard) category
 - Included a lot more words to Global Twitch Emotes
 - Fixed Images for BTTZ/FFZ/7TV (Hard)
 - Small Bug Fixes
